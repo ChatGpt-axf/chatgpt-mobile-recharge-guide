@@ -1,5 +1,7 @@
 # 2026 手机怎么充值 ChatGPT Plus？国内手机端自助开通完整教程
 
+> [查看完整教程目录](https://github.com/ChatGpt-axf/chatgpt-plus-pro-cn-guide#订阅与充值教程)
+
 <img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/b93e2deb-5beb-4472-8d17-ed33be050547" />
 
 
