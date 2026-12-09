@@ -17,7 +17,7 @@
 
 **爱续费充值入口：**
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ## 一、手机充值 ChatGPT 需要准备什么？
 
@@ -37,7 +37,7 @@
 
 打开手机浏览器，在地址栏输入：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入爱续费网站后，查看当前提供的 ChatGPT 相关商品。
 
@@ -146,7 +146,7 @@
 
 可以了解国内第三方自助开通方案：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 ### 4. 支付宝和微信都可以使用吗？
 
@@ -166,7 +166,7 @@
 
 **官方网站：**
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 进入网站后，选择需要的商品，确认价格和服务说明，按照页面提示填写订单并完成付款。
 
@@ -198,7 +198,7 @@
 
 如果你正在寻找国内 ChatGPT 手机充值入口，可以直接访问：
 
-[**https://cwx.aixufei.com**](https://cwx.aixufei.com)
+[**https://cwxaichong.com/**](https://cwxaichong.com/)
 
 根据当前商品说明选择套餐，按照页面提示完成下单即可。
 
